@@ -1,5 +1,5 @@
 
-My PROJECTS & COLLABORATIONS
+MY PROJECTS & COLLABORATIONS
 
 - Advanced Manufacturing & Engineering
 
