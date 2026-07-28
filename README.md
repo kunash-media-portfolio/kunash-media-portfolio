@@ -6,6 +6,7 @@ PROJECTS & COLLABORATIONS
 Technology-driven solutions for manufacturing and engineering businesses, focusing on performance, precision, and operational efficiency.
 
 AP Measurements — https://apmeasurements.com/home.html
+
 Carline Auto Pvt. Ltd. — https://carline-auto.com/
 
 - Sustainability & Environmental Solutions
@@ -13,6 +14,7 @@ Carline Auto Pvt. Ltd. — https://carline-auto.com/
 Digital solutions for businesses focused on sustainable practices, e-waste management, and water treatment technologies.
 
 VOZON — https://vozon.in/
+
 Topfield Water Solutions — https://topfieldwatersolutions.in/
 
 - Healthcare & Wellness
@@ -20,6 +22,7 @@ Topfield Water Solutions — https://topfieldwatersolutions.in/
 Professional digital platforms for healthcare specialists, supporting better patient engagement and service accessibility.
 
 Dr. Pritam Titar — https://drpritamtitar.in/
+
 Dr. Chandrashekhar Sonawane — https://drshekharsjointreplacement.com/
 
 - Immersive Media & Technology
