@@ -1,26 +1,42 @@
-🚀 My Projects & Collaborations
-I'm passionate about applying technology and solutions across various industries. Here are some of the projects and sectors I've had the privilege to work with:
 
-🛠️ Advanced Manufacturing & Engineering
-AP Measurements: High-performance suspension testing solutions for vehicles, from mountain bikes to F1 cars. Products include Electromagnetic Shock Dynos, Spring Rate Testers, and Corner Weight Scales.
+PROJECTS & COLLABORATIONS
 
-Carline Auto Pvt. Ltd.: Precision sheet-metal manufacturing since 1990. Specialists in air filters, air tanks, and complex assemblies for industry leaders like Tata Motors.
+- Advanced Manufacturing & Engineering
 
-♻️ Sustainability & Environmental Solutions
-VOZON: India's leading e-waste recycler in Pune, offering secure, certified, and sustainable electronic waste disposal for enterprises.
+Technology-driven solutions for manufacturing and engineering businesses, focusing on performance, precision, and operational efficiency.
 
-Topfield Water Solutions: Total water solutions, from domestic purifiers to large-scale industrial STP, WTP, and RO plants, with comprehensive AMC support.
+AP Measurements — https://apmeasurements.com/home.html
+Carline Auto Pvt. Ltd. — https://carline-auto.com/
 
-🩺 Healthcare & Wellness
-Dr. Pritam Titar: Interventional Cardiologist providing comprehensive, patient-centric cardiac care across multiple locations in Pune.
+- Sustainability & Environmental Solutions
 
-Dr. Chandrashekhar Sonawane: Consultant Orthopaedic and Joint Replacement Surgeon, offering expert care in Pune and surrounding regions.
+Digital solutions for businesses focused on sustainable practices, e-waste management, and water treatment technologies.
 
-📸 Immersive Media & Technology
-We Are 360 Media: Immersive technology agency delivering high-fidelity 360° Virtual Tours for real estate, hospitality, education, and cultural heritage sectors.
+VOZON — https://vozon.in/
+Topfield Water Solutions — https://topfieldwatersolutions.in/
 
-🔮 Spiritual & Numerological Guidance
-Astro Numerics: Provides personalized spiritual guidance through Vedic astrology, numerology, tarot reading, and Vastu consultation.
+- Healthcare & Wellness
 
-🛒 Retail & Traditional Business
-Fazlehusen Munawerali: A century-old, trusted name in Pune's main market, providing premium quality PVC pipes, fittings, and plumbing solutions for over 40 years.
+Professional digital platforms for healthcare specialists, supporting better patient engagement and service accessibility.
+
+Dr. Pritam Titar — https://drpritamtitar.in/
+Dr. Chandrashekhar Sonawane — https://drshekharsjointreplacement.com/
+
+- Immersive Media & Technology
+
+Innovative digital solutions focused on immersive experiences, virtual tours, and interactive visual technologies.
+
+We Are 360 Media — https://weare360.media/
+
+- Spiritual & Numerological Guidance
+
+Digital platforms designed for personalised astrology, numerology, tarot, and spiritual consultation services.
+
+Astro Numerics — https://astronumerics.co.in/
+
+- Retail & Traditional Business
+
+Modern digital solutions for established retail and traditional businesses, helping strengthen their online presence.
+
+Fazlehusen Munawerali — https://fazlehusen.com/
+
